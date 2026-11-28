@@ -1,0 +1,14 @@
+{
+    "manifest_version": 3,
+    "name": "Connections",
+    "description": "All social connections for ImReallySpeed, ImReallyScripted, ImReallyAlted and ImReallyAppy",
+    "icons": {
+        "128": "128.png"
+    },
+    "version": "1.0",
+    "omnibox": { "keyword": "imreally" },
+    "action": {
+        "default_popup": "popup.html",
+        "default_title": "Connections"
+    }
+}

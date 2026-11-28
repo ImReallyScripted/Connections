@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            width: 300px;
+            padding: 16px;
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: #ffffff;
+            color: #1f2937;
+        }
+
+        h3 {
+            margin: 0 0 12px 0;
+            font-size: 14px;
+            font-weight: 600;
+            color: #111827;
+        }
+
+        input {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 9px 12px;
+            font-size: 13px;
+            border: 1px solid #d1d5db;
+            border-radius: 8px;
+            outline: none;
+            transition: border-color 0.15s ease, box-shadow 0.15s ease;
+        }
+
+        input:focus {
+            border-color: #2563eb;
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+        }
+
+        button {
+            width: 100%;
+            margin-top: 10px;
+            padding: 9px 12px;
+            font-size: 13px;
+            font-weight: 600;
+            color: #ffffff;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.15s ease, transform 0.1s ease;
+        }
+
+        button:hover {
+            background-color: #1d4ed8;
+        }
+
+        button:active {
+            transform: scale(0.98);
+        }
+
+        #youtube {
+            background-color: #ff0000;
+        }
+
+        #twitch {
+            background-color: #9146ff;
+        }
+
+        #discord {
+            background-color: #5865f2;
+        }
+
+        #github {
+            background-color: #333333;
+        }
+    </style>
+</head>
+<body>
+    <h3>Connections</h3>
+    <button id="youtube">YouTube</button>
+    <button id="twitch">Twitch</button>
+    <button id="discord">Discord</button>
+    <button id="github">GitHub</button>
+
+    <script src="popup.js"></script>
+</body>
+</html>
